@@ -1,0 +1,4 @@
+{
+  "count": 26,
+  "note": "Total first-party t.Skip/t.Skipf call sites (same module-boundary and skipDirNames exclusions as internal/doccheck.Root), as of this commit. Every one of them already carries a reason string. Raising this number requires editing this file in the same commit that adds the new skip, so a skip cannot grow silently (#798). Recount with: go test -run TestSkipCountMatchesCommitted ./internal/doccheck/... -v, or read the failure message, which prints the actual count."
+}
